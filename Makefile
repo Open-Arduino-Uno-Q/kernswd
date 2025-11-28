@@ -1,4 +1,7 @@
 obj-m += kernswd.o
+kernswd-objs := kernswd_core.o
+
+
 SRC := $(shell pwd)
 
 modules:
